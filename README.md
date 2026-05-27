@@ -297,10 +297,4 @@ Excluded from GitHub:
 - Host checkpoints with GitHub Releases, Google Drive, or Hugging Face
 - Add quantitative results and example predictions to this README
 
-## License
 
-Add a license file if you plan to make the repository public.
-
-## Author
-
-Replace this section with your name, GitHub profile, and any project/report links you want to share.
